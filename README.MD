@@ -1,3 +1,5 @@
+
+
 # SoftCFG: Uncertainty-Guided Stable Guidance for Visual Autoregressive Models
 
 ![SoftCFG](assets/fig_1.png "SoftCFG")
@@ -28,7 +30,7 @@ The method is training-free, model-agnostic, and compatible with existing AR pip
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/[your-username]/SoftCFG.git
+   git clone https://github.com/Xudangliatiger/SoftCFG.git
    cd SoftCFG
    ```
 
